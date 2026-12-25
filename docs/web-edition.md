@@ -25,6 +25,15 @@ The app rejects malformed/oversized saved settings with an explicit error instea
 
 If you clear this site's storage, use a different browser profile, block site storage or use an incognito window, your settings may not persist. Export before wiping site data.
 
+### Move settings without losing the destination
+
+1. Open **Settings → Export backup** in the source browser profile or desktop app. Give the downloaded JSON a name that identifies the source and date.
+2. In the destination, export a second backup of its current settings first. A full settings import replaces the destination configuration; it is not a merge. In the desktop app it does not override an active comfort safety stop.
+3. In the destination, choose **Settings → Import backup** and select the source file. If the app rejects it, keep the original backups. Do not clear browser storage or reset settings as a workaround.
+4. Check the active profile, schedule, theme and break preferences in the destination. Test notifications separately: permissions belong to the browser profile or operating system, not the exported JSON.
+
+Use the full settings backup for **Import backup**; a single profile export is not a full settings backup. To undo a successful import, use the same **Import backup** control with the destination backup from step 2. Keep both exports local unless you deliberately want to share the configuration: profile names and schedules are readable in the file.
+
 ## Optional browser notifications
 
 The **Test notification** button requests browser permission only following your click. Subsequent notifications may be submitted while a tab is open and the permission is granted. Browser and OS policies can suppress notifications, especially when the tab is backgrounded or the device is asleep. The in-app pause banner remains separate from OS notifications.
